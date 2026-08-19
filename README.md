@@ -1,6 +1,6 @@
 # It's Shoxrux Sunnatov 👋
 
-## 💻 Software Engineer
+## Software Engineer
 
 ---
 
