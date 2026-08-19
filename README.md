@@ -11,19 +11,19 @@ I enjoy building scalable systems, working with backend technologies, and improv
 
 ---
 
-## 🎓 Education
+## Education
 
-### 🐍 Python Development
+### Python Development
 **PDP Academy (2022 – 2023)**  
 Studying Python development, Django, REST API development, PostgreSQL, and Linux environments.
 
-### 📊 Economic Management
+### Economic Management
 **Samarkand Institute of Economics and Service (2025 – Present)**  
 Focused on economic analysis, business operations, financial planning, project management, and data-driven decision-making.
 
 ---
 
-## 💼 Work Experience
+## Work Experience
 
 ### 🛠 Technical Staff  
 **Elite School II (2023 – 2024)**  
@@ -31,19 +31,19 @@ Focused on economic analysis, business operations, financial planning, project m
 - Equipment setup and system maintenance  
 - Issue resolution and operational support for computer-based assessments  
 
-### 💡 Software Engineer  
+### Software Engineer  
 **Elite School II (2024 – 2024)**  
 - Design, development, and maintenance of an educational platform  
 - Ensuring reliability, scalability, and smooth user experience  
 
-### 🌍 Regional Manager  
+### Regional Manager  
 **Ufarmer (2025 – Present)**  
 - Regional management of software distribution  
 - Client relations and implementation support  
 
 ---
 
-## 🧠 Skills
+## Skills
 
 ### Programming & Technologies
 - Python / Django  
@@ -68,7 +68,7 @@ Focused on economic analysis, business operations, financial planning, project m
 
 ---
 
-## 🚀 Projects
+## Projects
 
 - 🌐 [Elite School Platform](https://eliteschool.me)  
 - 🌐 [English Learning Platform](https://english.eliteschool.me)  
@@ -77,12 +77,10 @@ Focused on economic analysis, business operations, financial planning, project m
 *Note: These projects are private and not publicly available on GitHub due to copyright limitations.*
 ---
 
-## 📫 Contact
+## Contact
 
-- 📧 Email: orozboyjigit@gmail.com  
-- 📱 Telegram: https://t.me/alexander_king  
-- 📍 Location: Samarkand, Uzbekistan  
+- Email: orozboyjigit@gmail.com  
+- Telegram: https://t.me/alexander_king  
+- Location: Samarkand, Uzbekistan  
 
 ---
-
-⭐️ *Feel free to connect with me.*
