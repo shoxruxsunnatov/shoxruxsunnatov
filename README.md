@@ -1,10 +1,10 @@
-# 👋 it's Shoxrux Sunnatov
+# It's Shoxrux Sunnatov 👋
 
 ## 💻 Software Engineer
 
 ---
 
-## 📍 About Me
+## About Me
 
 Software Engineer with experience in educational platforms, system support, and regional software management.  
 I enjoy building scalable systems, working with backend technologies, and improving user experience through clean and efficient solutions.
@@ -25,7 +25,7 @@ Focused on economic analysis, business operations, financial planning, project m
 
 ## Work Experience
 
-### 🛠 Technical Staff  
+### Technical Staff  
 **Elite School II (2023 – 2024)**  
 - Administration and technical support of computer systems and exam environments  
 - Equipment setup and system maintenance  
@@ -60,7 +60,7 @@ Focused on economic analysis, business operations, financial planning, project m
 
 ---
 
-## 🌐 Languages
+## Languages
 
 - Uzbek (Native)  
 - English (B2 - C1)  
